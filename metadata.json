@@ -1,0 +1,6 @@
+{
+  "name": "RAXI WIN",
+  "description": "RAXI WIN single-page digital platform offering streamlined registration, account login access, and transparent terms for eligible adults.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
